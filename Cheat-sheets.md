@@ -24,3 +24,22 @@ sudo dnf install crypto-devel
 sudo dnf install ruby-devel
 sudo dnf install rubygems
 ```
+In addition, if you wish to run the site via systemd (so, for example, it starts up automatically after a reboot), here's the file that you create called `/etc/systemd/system/jekyll.service`. (In this example the site is served under the shokin user account.)
+```
+[Unit]
+Description=Jekyll server daemon
+After=network.target
+
+[Service]
+Type=simple
+User=shokin
+WorkingDirectory=/home/shokin/jekyll-legumeinfo
+ExecStart=/home/shokin/bin/bundle exec jekyll serve
+KillMode=process
+Restart=on-failure
+RestartSec=42s
+RestartPreventExitStatus=255
+
+[Install]
+WantedBy=multi-user.target
+```
