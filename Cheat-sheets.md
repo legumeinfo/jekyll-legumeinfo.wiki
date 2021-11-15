@@ -1,7 +1,7 @@
 This page contains a collection of "cheat sheets" that developers and operations may find useful.
 
-## CentOS Setup
-CentOS is commonly used for development and production. The following is a script that will install the packages required to run jekyll-legumeinfo on CentOS 8 without Docker:
+## CentOS 8 Setup
+CentOS 8 Stream is the OS used at NCGR for development and production. The following is a script that will install the packages required to run jekyll-legumeinfo on CentOS 8 without Docker:
 ```bash
 #!/bin/sh
 ##
