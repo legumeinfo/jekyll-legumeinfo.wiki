@@ -11,7 +11,7 @@ The agreed-upon convention for naming tags (see [issue#4](https://github.com/leg
 An example workflow using `git`, where the current working directory is assumed to be in a local legumeinfo/jekyll-legumeinfo repository:
 
 ```
-git checkout main             # ,,,if the local git isn't already on the main branch
+git checkout main             # ...if the local git isn't already on the main branch
 git pull origin main          # ensure latest & greatest (or at least latest)
 git tag 2022-04-06.1          # create a (local) tag
 git push origin 2022-04-06.1  # push (only) that tag
