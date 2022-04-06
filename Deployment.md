@@ -13,8 +13,10 @@ An example workflow using `git`, where the current working directory is assumed 
 ```
 git checkout main             # ...if the local git isn't already on the main branch
 git pull origin main          # ensure latest & greatest (or at least latest)
-git tag 2022-04-06.1          # create a (local) tag
-git push origin 2022-04-06.1  # push (only) that tag
+git describe --tags           # see what the current tag is
+2022-04-06.1
+git tag 2022-04-06.2          # create a new (local) tag, incrementing the dot version or updating to new date with .1
+git push origin 2022-04-06.2  # push (only) the new tag
 ```
 
 The static site resulting from the build is deployed into the [legumeinfo/legumeinfo.org@www.legumeinfo.org](https://github.com/legumeinfo/legumeinfo.org/tree/www.legumeinfo.org) repo/branch, and hosted via GitHub Pages.
