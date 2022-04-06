@@ -15,7 +15,7 @@ $ git checkout main             # ...if the local git isn't already on the main 
 $ git pull origin main          # ensure latest & greatest (or at least latest)
 $ git describe --tags           # see what the current tag is
 2022-04-06.1
-$ git tag 2022-04-06.2          # create a new (local) tag, incrementing the dot version or updating to new date with .1
+$ git tag 2022-04-06.2          # create a new (local) tag (see above for syntax)
 $ git push origin 2022-04-06.2  # push (only) the new tag
 ```
 
