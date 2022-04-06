@@ -16,3 +16,5 @@ git pull origin main          # ensure latest & greatest (or at least latest)
 git tag 2022-04-06.1          # create a (local) tag
 git push origin 2022-04-06.1  # push (only) that tag
 ```
+
+The static site resulting from the build is deployed into the [legumeinfo/legumeinfo.org@www.legumeinfo.org](https://github.com/legumeinfo/legumeinfo.org/tree/www.legumeinfo.org) repo/branch, and hosted via GitHub Pages.
