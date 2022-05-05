@@ -18,9 +18,9 @@ Here is the workflow for _routine_ content updates: adding blog posts, news item
 ![pull request 1](img/pull-request-1.png)
 ![pull request 2](img/pull-request-2.png)
 ![pull request 3](img/pull-request-3.png)
-![pull request 4](img/pull-request-4.png)
 
-5. **Wait a few minutes for the GitHub Actions to complete** which update**** the staging site. You'll see a green check mark if all went well.
+5. **Wait a few minutes for the GitHub Actions to complete** which update**** the staging site. You'll see a brown dot while the GitHub Actions are working, then a green check mark if all went well. (You may have to refresh the page to see the green check mark.)
+![pull request 4](img/pull-request-4.png)
 ![github action check mark](img/github-action-check.png)
 
 6. **Check your work on the staging site** https://jekyll-stage.legumeinfo.org/
