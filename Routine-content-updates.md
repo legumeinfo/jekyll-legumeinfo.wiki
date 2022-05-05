@@ -7,11 +7,13 @@ Here is the workflow for _routine_ content updates: adding blog posts, news item
 2. **Edit and/or create the appropriate files on that branch**, which is easy to do right on the GitHub website.
 ![create a new blog file](img/create-blog-page.png)
 ![new file dialog 1](img/new-file-1.png)
-![new file dialog 2](img/new-file-2.png)
+
 3. **Commit each edit** to your branch.
+![new file dialog 2](img/new-file-2.png)
 ![edit post 1](img/edit-post-1.png)
 ![edit post 2](img/edit-post-2.png)
 ![compare to main](img/compare-to-main.png)
+
 4. **Submit a pull request** from your branch to main, and approve it.
 ![pull request 1](img/pull-request-1.png)
 ![pull request 2](img/pull-request-2.png)
