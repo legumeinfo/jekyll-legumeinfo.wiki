@@ -12,9 +12,9 @@ Here is the workflow for _routine_ content updates: adding blog posts, news item
 ![new file dialog 2](img/new-file-2.png)
 ![edit post 1](img/edit-post-1.png)
 ![edit post 2](img/edit-post-2.png)
-![compare to main](img/compare-to-main.png)
 
 4. **Submit a pull request** from your branch to main, and approve it.
+![compare to main](img/compare-to-main.png)
 ![pull request 1](img/pull-request-1.png)
 ![pull request 2](img/pull-request-2.png)
 ![pull request 3](img/pull-request-3.png)
