@@ -1,21 +1,21 @@
 Here is the workflow for _routine_ content updates: adding blog posts, news items, announcements, editing static text on pages. This workflow assumes that all the work you're doing is being done on the GitHub website; but you're welcome to create a branch of the repo on your own computer, edit it there, and commit it back to the repo if you prefer.
 
-1. Create a new branch, named something like `jc-may-announcements` in the jekyll-legumeinfo repository
+1. **Create a new branch** named something like `jc-may-announcements` in the jekyll-legumeinfo repository
 
-2. Edit the appropriate files on that branch, which is easy to do right on the GitHub website.
+2. **Edit and/or create**** the appropriate files on that branch**, which is easy to do right on the GitHub website.
 
-3. Commit each edit to your branch.
+3. **Commit each edit** to your branch.
 
-4. Submit a pull request from your branch to main, and approve it.
+4. **Submit a pull request** from your branch to main, and approve it.
 
-5. Wait a few minutes for the GitHub Actions to complete and update the staging site.
+5. **Wait a few minutes for the GitHub Actions to complete** which update**** the staging site. You'll see a green check mark if all went well.
 
-6. Check your work on the staging site https://jekyll-stage.legumeinfo.org/
+6. **Check your work on the staging site** https://jekyll-stage.legumeinfo.org/
 
 7. If corrections need to be made, repeat steps 2 through 6.
 
-8. When you are satisfied with the staging site, add a tag like `2022-05-06.1` to the main repo, which will auto-magically update the production site.
+8. When you are satisfied with the staging site, **create a new release** with a tag like `2022-05-06.1` on the main repo. This will auto-magically update the production site https://legumeinfo.org/
 
-9. Delete your temporary branch.
+9. **Check the production site.** (It should look identical to the staging site, it's an exact copy.)
 
-10. Check that the production site https://legumeinfo.org/ has your updates and looks good. (It should, it's an exact copy of the staging site you just tagged.)
+10. Delete your temporary branch.
