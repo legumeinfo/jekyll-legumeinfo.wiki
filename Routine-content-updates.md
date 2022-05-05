@@ -1,7 +1,7 @@
 Here is the workflow for _routine_ content updates: adding blog posts, news items, announcements, editing static text on pages. This workflow assumes that all the work you're doing is being done on the GitHub website; but you're welcome to create a branch of the repo on your own computer, edit it there, and commit it back to the repo if you prefer.
 
 1. **Create a new branch** named something like `may-5-blog-post` in the jekyll-legumeinfo repository
-![](/img/'Screenshot 2022-05-05 at 14-52-17 Branches · legumeinfo jekyll-legumeinfo.png')
+![](img/'Screenshot 2022-05-05 at 14-52-17 Branches · legumeinfo jekyll-legumeinfo.png')
 2. **Edit and/or create**** the appropriate files on that branch**, which is easy to do right on the GitHub website.
 
 3. **Commit each edit** to your branch.
