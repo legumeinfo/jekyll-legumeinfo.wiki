@@ -7,17 +7,26 @@ Here is the workflow for _routine_ content updates: adding blog posts, news item
 2. **Edit and/or create the appropriate files on that branch**, which is easy to do right on the GitHub website.
 ![create a new blog file](img/create-blog-page.png)
 ![new file dialog 1](img/new-file-1.png)
+![new file dialog 2](img/new-file-2.png)
 3. **Commit each edit** to your branch.
-
+![edit post 1](img/edit-post-1.png)
+![edit post 2](img/edit-post-2.png)
+![compare to main](img/compare-to-main.png)
 4. **Submit a pull request** from your branch to main, and approve it.
+![pull request 1](img/pull-request-1.png)
+![pull request 2](img/pull-request-2.png)
+![pull request 3](img/pull-request-3.png)
+![pull request 4](img/pull-request-4.png)
 
 5. **Wait a few minutes for the GitHub Actions to complete** which update**** the staging site. You'll see a green check mark if all went well.
+![github action check mark](img/github-action-check.png)
 
 6. **Check your work on the staging site** https://jekyll-stage.legumeinfo.org/
 
 7. If corrections need to be made, repeat steps 2 through 6.
 
 8. When you are satisfied with the staging site, **create a new release** with a tag like `2022-05-06.1` on the main repo. This will auto-magically update the production site https://legumeinfo.org/
+![tag release](img/tag-release.png)
 
 9. **Check the production site.** (It should look identical to the staging site, it's an exact copy.)
 
