@@ -1,0 +1,1 @@
+Here is the workflow for _routine_ content updates: adding blog posts, news items, announcements, editing static text on pages.
