@@ -5,7 +5,7 @@ Here is the workflow for _routine_ content updates: adding blog posts, news item
 ![name your branch](img/name-branch.png)
 
 2. **Edit and/or create the appropriate files on that branch**, which is easy to do right on the GitHub website.
-![create a new blog file](create-blog-page.png)
+![create a new blog file](img/create-blog-page.png)
 ![new file dialog 1](img/new-file-1.png)
 3. **Commit each edit** to your branch.
 
