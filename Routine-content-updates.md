@@ -18,7 +18,7 @@ Here is the workflow for _routine_ content updates: adding blog posts, news item
 ***
 ![edit post 1](img/edit-post-1.png)
 
-4. **Submit a pull request** from your branch to main, and approve it.
+4. **Open a pull request** from your branch to main, and **Squash and merge** it into main.
 
 ![edit post 2](img/edit-post-2.png)
 ***
