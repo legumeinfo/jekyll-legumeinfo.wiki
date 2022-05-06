@@ -24,7 +24,7 @@ Here is the workflow for _routine_ content updates: adding blog posts, news item
 ***
 ![compare to main](img/compare-to-main.png)
 ***
-![pull request 1](img/pull-request-1.png)
+![squash merge](img/squash-merge.png)
 ***
 ![pull request 2](img/pull-request-2.png)
 ***
